@@ -1,1 +1,2 @@
 export const PRODUCT_DETAIL_PAGE_LABEL = "Módulo de detalle del producto";
+export const PRODUCT_DETAIL_PAGE_DESCRIPTION = "Esta página muestra información detallada sobre un producto específico, incluyendo imágenes, descripciones, precios y opciones de compra.";
